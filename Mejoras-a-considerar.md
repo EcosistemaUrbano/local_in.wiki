@@ -10,3 +10,4 @@ Comentarios de Vladimir Velázquez, Asunción
 Otras ideas
 
 * Admitir un título de una frase (similar al texto actual) + mayor extensión del texto.
+* Explorar posibilidades de crear red, debate, conexión.
