@@ -1,0 +1,1 @@
+- Consider uploading to the official Themes Directory http://codex.wordpress.org/Theme_Review
